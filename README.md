@@ -2,6 +2,12 @@
 
 # Fly-in
 
+<div align="center">
+
+![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/fly-ine.png)
+
+</div>
+
 ## Description
 
 Fly-in is a Python project that routes a fleet of drones through a network of connected zones.

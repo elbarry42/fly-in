@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/fly-ine.png)
+![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/fly-inm.png)
 
 </div>
 

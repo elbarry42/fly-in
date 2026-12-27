@@ -335,12 +335,14 @@ The provided maps were tested with their expected drone counts.
 | Easy       | Simple fork          |  4 turns |
 | Easy       | Basic capacity       |  4 turns |
 | Medium     | Dead end trap        |  8 turns |
-| Medium     | Circular loop        |  9 turns |
-| Medium     | Priority puzzle      |  6 turns |
+| Medium     | Circular loop        | 15 turns |
+| Medium     | Priority puzzle      |  7 turns |
 | Hard       | Maze nightmare       | 13 turns |
 | Hard       | Capacity hell        | 16 turns |
-| Hard       | Ultimate challenge   | 26 turns |
-| Challenger | The Impossible Dream | 45 turns |
+| Hard       | Ultimate challenge   | 27 turns |
+| Challenger | The Impossible Dream | 50 turns |
+
+All nine reference maps are solved within their target. The Challenger map is solved in 50 turns, above the reference record of 45.
 
 Additional stress tests were performed with 10, 20, and 50 drones on the Easy, Medium, and Hard maps.
 
